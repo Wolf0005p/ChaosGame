@@ -1,3 +1,5 @@
+// CISP 400 Chaos game - Solo projet cby Volodymyr Muzyka
+
 #include <SFML/Graphics.hpp>
 #include <SFML/Audio.hpp>
 #include <iostream>
